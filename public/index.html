@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors Online</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>✊✋✌ Rock Paper Scissors</h1>
+    <div id="setup">
+      <input id="name" placeholder="Enter your name" />
+      <input id="room" placeholder="Room name" />
+      <button onclick="createRoom()">Create Room</button>
+      <button onclick="joinRoom()">Join Room</button>
+    </div>
+
+    <div id="game" style="display:none;">
+      <p id="players"></p>
+      <div class="buttons">
+        <button onclick="makeMove('rock')">🪨 Rock</button>
+        <button onclick="makeMove('paper')">📄 Paper</button>
+        <button onclick="makeMove('scissors')">✂ Scissors</button>
+      </div>
+      <div id="result"></div>
+    </div>
+
+    <div class="rules">
+      <h3>Game Rules</h3>
+      <p>Rock beats Scissors</p>
+      <p>Scissors beats Paper</p>
+      <p>Paper beats Rock</p>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
